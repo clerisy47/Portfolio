@@ -77,6 +77,20 @@
   ],
   "experience": [
     {
+      "title": "AI Fellow",
+      "company": "Fusemachines",
+      "companyUrl": null,
+      "dates": "04/2026 – Present",
+      "description": "Built **Trustilo** as an **AI Fellow at Fusemachines** — a multi-agent AI system that automates **security questionnaire responses** with a **versioned evidence graph**, ensuring every material claim is citation-backed or escalated to a human reviewer.",
+      "bullets": [
+        "Designed a **multi-agent pipeline** (Supervisor, Librarian, Drafter, Critic, Mapper) over a **versioned evidence graph library**, with typed agent handoffs and cite-or-abstain answers tied to **filename and line range**.",
+        "Built agentic **GraphRAG retrieval** that discovers, reads complete evidence pages, and follows graph links before drafting—outperforming seed-only and single-shot RAG baselines.",
+        "Achieved **0.94 faithfulness** and **96% valid citations** on **CAIQ v4.1 (283 questions)**, cutting unsupported claims **8× vs direct LLM** and catching **91% of missing-evidence cases**.",
+        "Reduced reviewer time from **9.0 to 1.2 minutes per question** (**7.5× faster than manual**) while routing uncertain answers to human/SME review.",
+        "Implemented with **Python, FastAPI, Pydantic, and Obsidian GraphRAG**, with swappable model adapters (**OpenAI, Gemini, Meta**) and deterministic CI quality gates."
+      ]
+    },
+    {
       "title": "Research Intern",
       "company": "NAAMII",
       "companyUrl": null,
@@ -149,45 +163,6 @@
         },
         "Worked in cross-functional teams of **50+ contributors**, coordinating model development, data preprocessing, and evaluation workflows."
       ]
-    }
-  ],
-  "projects": [
-    {
-      "title": "MEDIWO — LLM-Powered Medical Workflow Optimization",
-      "url": "https://github.com/clerisy47/mediwo",
-      "description": "AI-assisted healthcare platform designed to optimize outpatient department (OPD) workflows by automating patient intake, reducing consultation overhead, and generating structured clinical summaries for doctors prior to consultation.",
-      "bullets": [
-        "Engineered a full-stack platform using **React, TypeScript, Tailwind CSS, FastAPI, and MongoDB**, supporting separate patient and doctor dashboards for streamlined clinical interaction.",
-        "Developed an adaptive **AI-driven intake chatbot** that collected and structured patient symptoms, reducing manual intake time by **~65%**.",
-        "Built a **RAG-based clinical summarization pipeline** using **Llama, LangGraph, and Chroma**, achieving **92% summary relevance accuracy** during internal evaluation.",
-        "Integrated an **OCR-based medical report digitization module**, enabling automated extraction from **500+ uploaded diagnostic documents**.",
-        "Designed a **human-in-the-loop feedback framework** that logged physician corrections as reward signals, improving summary precision by **18% across iterative retraining cycles**."
-      ]
-    },
-    {
-      "title": "Trustilo — Multi-Agent Security Questionnaire & Compliance Assurance",
-      "url": "https://github.com/clerisy47/Trustilo",
-      "description": "Multi-agent AI system that automates **security questionnaire responses** with a **versioned evidence graph**, ensuring every material claim is citation-backed or escalated to a human reviewer.",
-      "bullets": [
-        "Designed a **multi-agent pipeline** (Supervisor, Librarian, Drafter, Critic, Mapper) over a **versioned evidence graph library**, with typed agent handoffs and cite-or-abstain answers tied to **filename and line range**.",
-        "Built agentic **GraphRAG retrieval** that discovers, reads complete evidence pages, and follows graph links before drafting—outperforming seed-only and single-shot RAG baselines.",
-        "Achieved **0.94 faithfulness** and **96% valid citations** on **CAIQ v4.1 (283 questions)**, cutting unsupported claims **8× vs direct LLM** and catching **91% of missing-evidence cases**.",
-        "Reduced reviewer time from **9.0 to 1.2 minutes per question** (**7.5× faster than manual**) while routing uncertain answers to human/SME review.",
-        "Implemented with **Python, FastAPI, Pydantic, and Obsidian GraphRAG**, with swappable model adapters (**OpenAI, Gemini, Meta**) and deterministic CI quality gates."
-      ]
-    },
-    {
-      "title": "Volt Vision — Household Energy Demand Forecasting for Nepal",
-      "url": "https://github.com/clerisy47/VoltVision",
-      "description": "Machine learning-based forecasting system for predicting household energy demand and electricity pricing trends in Nepal.",
-      "bullets": [
-        "Processed and analyzed **30,000+ household energy consumption records** using **Pandas and NumPy** for large-scale demand pattern analysis.",
-        "Trained and optimized **XGBoost forecasting models**, achieving **14% lower MAE** than baseline regression approaches.",
-        "Implemented **SARIMAX and ARIMAX models** for multivariate time-series forecasting of household demand and tariff fluctuations.",
-        "Built end-to-end **MLOps deployment pipelines** using **ZenML and MLflow**, enabling experiment tracking and reproducible model versioning.",
-        "Improved forecasting reliability for seasonal demand spikes with **91% prediction accuracy during peak usage periods**."
-      ],
-      "cv": false
     }
   ],
   "portfolio": [
@@ -432,6 +407,10 @@
     {
       "title": "AWS Solutions Architect Associate",
       "url": "https://drive.google.com/file/d/1kAVw7omFaBA3XLmIJ-gFXK40n5D9WauL/view?usp=drive_link"
+    },
+    {
+      "title": "AWS Machine Learning Associate",
+      "url": "https://drive.google.com/file/d/1TBlzxCn2yP7t7tZYw90cGamMKrvktVuc/view?usp=drive_link"
     },
     {
       "title": "IBM Data Science Professional Certificate",

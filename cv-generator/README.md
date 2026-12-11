@@ -28,4 +28,4 @@ Outputs:
 
 Edit `data.json` to change content. Use `**bold**` for emphasis; optional `url` fields become clickable links.
 
-The same `data.json` also feeds the portfolio website. CV generation only uses the resume fields (`summary`, `experience`, `projects`, `education`, `skills`, `awards`, `leadership`, `contact`). Website-only fields like `portfolio`, `stats`, and `social` are ignored here.
+The same `data.json` also feeds the portfolio website. CV generation only uses the resume fields (`summary`, `experience`, `education`, `skills`, `awards`, `leadership`, `contact`). Website-only fields like `portfolio`, `stats`, and `social` are ignored here.

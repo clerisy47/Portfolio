@@ -92,16 +92,6 @@ def bullets_html(bullets: list) -> str:
     return f'<ul class="bullets">{"".join(bullet_html(b) for b in bullets)}</ul>'
 
 
-def title_with_link(title: str, url: str | None) -> str:
-    title_h = html.escape(title)
-    if not url:
-        return f'<span class="entry-title">{title_h}</span>'
-    href = html.escape(url, quote=True)
-    return (
-        f'<a class="title-link" href="{href}" target="_blank">{title_h}{EXT_ICON}</a>'
-    )
-
-
 def build_html(data: dict) -> str:
     style = STYLE_PATH.read_text(encoding="utf-8")
 
@@ -138,18 +128,6 @@ def build_html(data: dict) -> str:
 
     def include_on_cv(item: dict) -> bool:
         return item.get("cv", True) is not False
-
-    project_parts = [
-        f"""
-        <article class="entry">
-          <div>{title_with_link(proj['title'], proj.get('url'))}</div>
-          <div class="entry-desc">{md_to_html(proj['description'])}</div>
-          {bullets_html(proj['bullets'])}
-        </article>
-        """
-        for proj in data["projects"]
-        if include_on_cv(proj)
-    ]
 
     edu_parts = [
         f"""
@@ -244,11 +222,6 @@ def build_html(data: dict) -> str:
     <section class="section">
       <h2 class="section-title">Work Experience</h2>
       {"".join(exp_parts)}
-    </section>
-
-    <section class="section">
-      <h2 class="section-title">Academic Projects</h2>
-      {"".join(project_parts)}
     </section>
 
     <section class="section">
