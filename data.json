@@ -453,25 +453,55 @@
       "title": "Meta Backend Professional Certificate",
       "url": "https://www.coursera.org/account/accomplishments/specialization/certificate/VYQ79VKZ4DFX",
       "cv": false
+    },
+    {
+      "title": "LetsGrowMore Virtual Internship — Data Science Certificate of Completion",
+      "url": "https://drive.google.com/file/d/10DO1ksfX8YN5dFDv2QBUFflP_-YEqNOY/view?usp=drive_link",
+      "cv": false
+    },
+    {
+      "title": "LetsGrowMore Virtual Internship — Web Development Certificate of Completion",
+      "url": "https://drive.google.com/file/d/16JnJ3wd45vmnQ0huiVr5jqOY_cZqBept/view?usp=drive_link",
+      "cv": false
+    },
+    {
+      "title": "Sparks Foundation Internship Completion",
+      "url": "https://drive.google.com/file/d/1HKYgXcmVBSbVPHSeR5l6xeqpb4jAxUMy/view?usp=drive_link",
+      "cv": false
+    },
+    {
+      "title": "Stanford — Recognition of Teaching Service (Probability for AI Section Leader)",
+      "url": "https://drive.google.com/file/d/1NK9oxYfi7AzkxxlfuOLL0amcWna02IzI/view?usp=drive_link",
+      "cv": false
     }
   ],
   "leadership": [
+    {
+      "organization": "IEEE Computer Society Pulchowk Student Branch Chapter",
+      "role": "Webmaster",
+      "dates": "01/2025 – 12/2026",
+      "bullets": [],
+      "cv": false
+    },
     {
       "organization": "Data Research Council For Students",
       "role": "Core Member",
       "dates": "11/2022 – 12/2023",
       "bullets": [
-        "Mentored **200+ students** in **intermediate Python**, providing guidance and support to help them improve their skills."
+        "Mentored **200+ students** in **intermediate Python**, providing guidance and support to help them improve their skills.",
+        "Organised **national blog competition**",
+        "Managed **GitHub repositories, social media accounts, and Discord servers**, ensuring that these platforms were up-to-date and effectively engaged with our community."
       ],
       "cv": false
     },
     {
       "organization": "Together We Learn",
-      "role": "Co founder",
+      "role": "Co-Founder and Secretary",
       "dates": "03/2022 – 08/2023",
       "bullets": [
-        "Co-founded and led an organization of **500+** members",
-        "Conducted **5+ webinars** and **10+ newsletters** focused on **data science** and **programming** in general, providing valuable information and updates to **200+ subscribers**."
+        "Built an organization of **500+** members and led them",
+        "Conducted **5+ webinars** on programming-related topics, sharing knowledge and insights with a broad audience.",
+        "Wrote **10+ newsletters** focused on **data science** and **programming** in general, providing valuable information and updates to **200+ subscribers**."
       ],
       "cv": false
     },

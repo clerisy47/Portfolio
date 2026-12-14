@@ -113,6 +113,41 @@
             })
             .join("");
 
+    const renderLeadership = (leadership) =>
+        (leadership || [])
+            .map((item) => {
+                const bullets = (item.bullets || [])
+                    .map((b) => `• ${mdToHtml(bulletText(b))}`)
+                    .join("<br><br>");
+                return `
+                <div class="timeline-item">
+                    <div class="tl-icon">
+                        <i class="fas fa-briefcase"></i>
+                    </div>
+                    <p class="tl-duration">${escapeHtml(formatDates(item.dates))}</p>
+                    <h5>${escapeHtml(item.role)}<span> <br> ${escapeHtml(item.organization)}</span></h5>
+                    ${bullets ? `<p>${bullets}</p>` : ""}
+                </div>`;
+            })
+            .join("");
+
+    const renderAwards = (awards) =>
+        (awards || [])
+            .map((award) => {
+                const link = award.url
+                    ? `<p><a href="${escapeHtml(award.url)}" target="_blank" rel="noopener">View certificate <i class="fas fa-external-link-alt"></i></a></p>`
+                    : "";
+                return `
+                <div class="timeline-item">
+                    <div class="tl-icon">
+                        <i class="fas fa-award"></i>
+                    </div>
+                    <h5>${escapeHtml(award.title)}</h5>
+                    ${link}
+                </div>`;
+            })
+            .join("");
+
     const renderEducation = (education) =>
         (education || [])
             .map(
@@ -216,6 +251,8 @@
         skills: (data) => renderSkills(data.skills),
         experience: (data) => renderExperience(data.experience),
         education: (data) => renderEducation(data.education),
+        leadership: (data) => renderLeadership(data.leadership),
+        awards: (data) => renderAwards(data.awards),
         portfolio: (data) => renderPortfolio(data.portfolio),
         social: (data) => renderSocial(data.social),
         contactInfo: (data) => renderContactInfo(data),
