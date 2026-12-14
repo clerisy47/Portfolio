@@ -111,7 +111,16 @@
       "description": "Sectional Lead for **Probability for AI (PAI)**, a free Stanford Online course based on **CS109** material, teaching the probability foundations that modern AI is built on.",
       "bullets": [
         "Taught and mentored a section of **20 students from 14 nations** through the six-week PAI curriculum.",
-        "Guided weekly labs pairing core probability with applied builds—**inference-time resource decision makers**, **probabilistic artwork**, **MLE-based trackers**, **logistic regression test suites**, **neural network visualizations**, and **probabilistic evaluation** covering fairness and calibration."
+        "Guided weekly labs pairing core probability with applied builds—**inference-time resource decision makers**, **probabilistic artwork**, **MLE-based trackers**, **logistic regression test suites**, **neural network visualizations**, and **probabilistic evaluation** covering fairness and calibration.",
+        {
+          "text": "Received **Recognition of Teaching Service** from Stanford for serving as a volunteer section leader for Probability for AI.",
+          "links": [
+            {
+              "label": "Recognition of Teaching Service",
+              "url": "https://drive.google.com/file/d/1NK9oxYfi7AzkxxlfuOLL0amcWna02IzI/view?usp=drive_link"
+            }
+          ]
+        }
       ]
     },
     {
@@ -391,6 +400,14 @@
   ],
   "awards": [
     {
+      "title": "AWS Solutions Architect Associate",
+      "url": "https://drive.google.com/file/d/1kAVw7omFaBA3XLmIJ-gFXK40n5D9WauL/view?usp=drive_link"
+    },
+    {
+      "title": "AWS Machine Learning Associate",
+      "url": "https://drive.google.com/file/d/1TBlzxCn2yP7t7tZYw90cGamMKrvktVuc/view?usp=drive_link"
+    },
+    {
       "title": "National IT Olympiad Silver Medalist",
       "url": null,
       "cv": false
@@ -403,14 +420,6 @@
       "title": "Runner UP:- Nepal Hacks by NAAMi and SecurityPal",
       "url": "https://www.linkedin.com/posts/nitesh-baniya_there-were-some-who-won-and-some-who-didn-activity-7324824908151013377-QMUp?utm_source=share&utm_medium=member_desktop&rcm=ACoAAC24a6YBauQrbw9kMyE_8TW0_8698U7t5b4",
       "cv": false
-    },
-    {
-      "title": "AWS Solutions Architect Associate",
-      "url": "https://drive.google.com/file/d/1kAVw7omFaBA3XLmIJ-gFXK40n5D9WauL/view?usp=drive_link"
-    },
-    {
-      "title": "AWS Machine Learning Associate",
-      "url": "https://drive.google.com/file/d/1TBlzxCn2yP7t7tZYw90cGamMKrvktVuc/view?usp=drive_link"
     },
     {
       "title": "IBM Data Science Professional Certificate",
@@ -452,26 +461,6 @@
     {
       "title": "Meta Backend Professional Certificate",
       "url": "https://www.coursera.org/account/accomplishments/specialization/certificate/VYQ79VKZ4DFX",
-      "cv": false
-    },
-    {
-      "title": "LetsGrowMore Virtual Internship — Data Science Certificate of Completion",
-      "url": "https://drive.google.com/file/d/10DO1ksfX8YN5dFDv2QBUFflP_-YEqNOY/view?usp=drive_link",
-      "cv": false
-    },
-    {
-      "title": "LetsGrowMore Virtual Internship — Web Development Certificate of Completion",
-      "url": "https://drive.google.com/file/d/16JnJ3wd45vmnQ0huiVr5jqOY_cZqBept/view?usp=drive_link",
-      "cv": false
-    },
-    {
-      "title": "Sparks Foundation Internship Completion",
-      "url": "https://drive.google.com/file/d/1HKYgXcmVBSbVPHSeR5l6xeqpb4jAxUMy/view?usp=drive_link",
-      "cv": false
-    },
-    {
-      "title": "Stanford — Recognition of Teaching Service (Probability for AI Section Leader)",
-      "url": "https://drive.google.com/file/d/1NK9oxYfi7AzkxxlfuOLL0amcWna02IzI/view?usp=drive_link",
       "cv": false
     }
   ],

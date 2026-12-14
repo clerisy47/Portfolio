@@ -92,11 +92,23 @@
             )
             .join("");
 
+    const bulletHtml = (bullet) => {
+        let html = mdToHtml(bulletText(bullet));
+        (bullet?.links || []).forEach((link) => {
+            const label = escapeHtml(link.label);
+            html = html.replace(
+                `<strong>${label}</strong>`,
+                `<a href="${escapeHtml(link.url)}" target="_blank" rel="noopener"><strong>${label}</strong></a>`
+            );
+        });
+        return html;
+    };
+
     const renderExperience = (experience) =>
         (experience || [])
             .map((job) => {
                 const bullets = (job.bullets || [])
-                    .map((b) => `• ${mdToHtml(bulletText(b))}`)
+                    .map((b) => `• ${bulletHtml(b)}`)
                     .join("<br><br>");
                 return `
                 <div class="timeline-item">
@@ -117,7 +129,7 @@
         (leadership || [])
             .map((item) => {
                 const bullets = (item.bullets || [])
-                    .map((b) => `• ${mdToHtml(bulletText(b))}`)
+                    .map((b) => `• ${bulletHtml(b)}`)
                     .join("<br><br>");
                 return `
                 <div class="timeline-item">
